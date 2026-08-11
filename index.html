@@ -24,12 +24,14 @@
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
   <!-- Animated aurora background -->
   <div class="aurora" aria-hidden="true">
     <span class="blob blob-1"></span>
     <span class="blob blob-2"></span>
     <span class="blob blob-3"></span>
-    <div class="grid-overlay"></div>
   </div>
 
   <!-- Navigation -->
@@ -42,6 +44,7 @@
 
       <nav class="nav__links" id="navLinks" aria-label="Primary">
         <a href="#home" class="nav__link is-active">Home</a>
+        <a href="#story" class="nav__link">Watch</a>
         <a href="#about" class="nav__link">About</a>
         <a href="#services" class="nav__link">Services</a>
         <a href="#impact" class="nav__link">Impact</a>
@@ -59,7 +62,7 @@
     <!-- Hero -->
     <section class="hero" id="home">
       <div class="container hero__grid">
-        <div class="hero__copy reveal">
+        <div class="hero__copy reveal" data-reveal="left">
           <span class="pill"><span class="pill__dot"></span> Reducing textile waste since 2019</span>
           <h1 class="hero__title">Giving used clothing a <span class="grad-text">second life</span>, worldwide.</h1>
           <p class="hero__lead">
@@ -88,8 +91,8 @@
           </div>
         </div>
 
-        <div class="hero__visual reveal" data-delay="150">
-          <div class="glass hero__card hero__card--main">
+        <div class="hero__visual reveal" data-reveal="right" data-delay="150">
+          <div class="glass hero__card hero__card--main" data-parallax="-0.045">
             <div class="hero__card-head">
               <span class="dotrow"><i></i><i></i><i></i></span>
               <span class="tag tag--live">Live shipments</span>
@@ -132,6 +135,28 @@
       </div>
     </div>
 
+    <!-- Video showcase -->
+    <section class="section video-section" id="story">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow">Watch</span>
+          <h2 class="section__title">DYN in motion</h2>
+          <p class="section__sub">A closer look at how we sort, grade and give used clothing a second life around the world.</p>
+        </div>
+
+        <button class="video-feature glass reveal" data-reveal="scale" data-yt="cw9XJvnpDO0" aria-label="Play the DYN Exporters feature video">
+          <img class="video-feature__poster" src="https://i.ytimg.com/vi/cw9XJvnpDO0/maxresdefault.jpg" alt="DYN Exporters feature video" loading="lazy"
+               onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/cw9XJvnpDO0/hqdefault.jpg';" />
+          <span class="video-feature__shade"></span>
+          <span class="video-play"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          <span class="video-feature__label">
+            <strong>Our story</strong>
+            <small>Play video</small>
+          </span>
+        </button>
+      </div>
+    </section>
+
     <!-- About -->
     <section class="section" id="about">
       <div class="container">
@@ -141,8 +166,8 @@
         </div>
 
         <div class="about__grid">
-          <div class="about__media reveal">
-            <div class="glass about__frame">
+          <div class="about__media reveal" data-reveal="left">
+            <div class="glass about__frame" data-parallax="0.05">
               <img src="assets/img/team.jpg" alt="Marc Nanthakumar and Dushanthan Nanthakumar, founders of DYN Exporters Canada" loading="lazy" />
             </div>
             <div class="glass about__badge">
@@ -151,7 +176,7 @@
             </div>
           </div>
 
-          <div class="about__body reveal" data-delay="120">
+          <div class="about__body reveal" data-reveal="right" data-delay="120">
             <p class="lead">
               DYN Exporters Canada Inc. is a family business run by
               <strong>Marc Nanthakumar</strong> and <strong>Dushanthan Nanthakumar</strong>.
@@ -198,7 +223,7 @@
         </div>
 
         <div class="cards cards--2">
-          <article class="glass service reveal">
+          <article class="glass service reveal" data-reveal="scale">
             <div class="service__img">
               <img src="assets/img/service-inquiry.jpg" alt="Warehouse of sorted used clothing ready for export" loading="lazy" />
               <span class="service__chip">Exporters</span>
@@ -210,7 +235,7 @@
             </div>
           </article>
 
-          <article class="glass service reveal" data-delay="120">
+          <article class="glass service reveal" data-reveal="scale" data-delay="120">
             <div class="service__img">
               <img src="assets/img/service-local.jpg" alt="Local thrift store shelves stocked with second-hand clothing" loading="lazy" />
               <span class="service__chip">Local &amp; Canada</span>
@@ -253,7 +278,7 @@
         </div>
 
         <div class="impact-grid">
-          <article class="glass impact impact--wide reveal">
+          <article class="glass impact impact--wide reveal" data-reveal="scale">
             <div class="impact__img">
               <img src="assets/img/sickkids.jpg" alt="DYN Exporters SickKids hospital partnership" loading="lazy" />
             </div>
@@ -286,10 +311,14 @@
             </div>
           </article>
 
-          <article class="glass impact reveal" data-delay="80">
-            <div class="impact__icon">🚨</div>
+          <article class="glass impact impact--video reveal" data-delay="80" data-yt="5OgCxUQ8aoU" role="button" tabindex="0" aria-label="Play the OVERT partnership video">
+            <div class="impact__img">
+              <img src="https://i.ytimg.com/vi/5OgCxUQ8aoU/hqdefault.jpg" alt="Ontario Volunteer Emergency Response Team video" loading="lazy" />
+              <span class="video-feature__shade"></span>
+              <span class="video-play video-play--sm"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+            </div>
             <div class="impact__body">
-              <span class="tag">Community</span>
+              <span class="tag">Community · Video</span>
               <h3>OVERT partnership</h3>
               <p>Proud past partner of the Ontario Volunteer Emergency Response Team, supporting local readiness efforts.</p>
             </div>
@@ -393,6 +422,16 @@
 
   <a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
 
+  <!-- Video lightbox -->
+  <div class="vbox" id="vbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="vbox__backdrop" data-vbox-close></div>
+    <div class="vbox__dialog">
+      <button class="vbox__close" id="vboxClose" aria-label="Close video">&times;</button>
+      <div class="vbox__frame" id="vboxFrame"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/lenis.min.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
