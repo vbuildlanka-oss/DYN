@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.dynexports.com	TRUE	/	FALSE	1999999999	XSRF-TOKEN	1786480810|7jfj8WDny0I2
+www.dynexports.com	TRUE	/	FALSE	1999999999	sec-fetch-unsupported	1
+www.dynexports.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+www.dynexports.com	TRUE	/	FALSE	1999999999	ssr-caching	cache#desc=miss#varnish=miss_miss#dc#desc=fastly_sea1_g
+
