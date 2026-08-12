@@ -16,10 +16,10 @@
 
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
 
-  <!-- Fonts -->
+  <!-- Fonts: editorial serif + humanist sans + mono for labels -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
@@ -27,19 +27,15 @@
   <!-- Scroll progress indicator -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Animated aurora background -->
-  <div class="aurora" aria-hidden="true">
-    <span class="blob blob-1"></span>
-    <span class="blob blob-2"></span>
-    <span class="blob blob-3"></span>
-  </div>
+  <!-- Paper texture + soft washes -->
+  <div class="paper" aria-hidden="true"></div>
 
   <!-- Navigation -->
   <header class="nav" id="nav">
     <div class="container nav__inner">
       <a href="#home" class="brand" aria-label="DYN Exporters home">
         <span class="brand__mark">DYN</span>
-        <span class="brand__text">Exporters<span class="brand__sub">Canada Inc.</span></span>
+        <span class="brand__text">Exporters<span class="brand__sub">Canada Inc. — est. 2019</span></span>
       </a>
 
       <nav class="nav__links" id="navLinks" aria-label="Primary">
@@ -49,7 +45,7 @@
         <a href="#services" class="nav__link">Services</a>
         <a href="#impact" class="nav__link">Impact</a>
         <a href="#contact" class="nav__link">Contact</a>
-        <a href="#contact" class="btn btn--sm nav__cta">Get a Quote</a>
+        <a href="#contact" class="btn btn--sm nav__cta">Get a quote</a>
       </nav>
 
       <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
@@ -63,66 +59,54 @@
     <section class="hero" id="home">
       <div class="container hero__grid">
         <div class="hero__copy reveal" data-reveal="left">
-          <span class="pill"><span class="pill__dot"></span> Reducing textile waste since 2019</span>
-          <h1 class="hero__title">Giving used clothing a <span class="grad-text">second life</span>, worldwide.</h1>
+          <span class="kicker"><span class="kicker__mark"></span> Reducing textile waste since 2019</span>
+          <h1 class="hero__title">
+            Giving used clothing a
+            <span class="u-mark">second life<svg class="scribble" viewBox="0 0 320 26" preserveAspectRatio="none" aria-hidden="true"><path d="M5 17 C 70 5, 130 24, 195 12 S 300 7, 315 18" /></svg></span>,
+            <span class="hero__title-tail">the world over.</span>
+          </h1>
           <p class="hero__lead">
-            DYN Exporters Canada Inc. sorts, grades and exports quality second-hand
-            clothing and textiles — keeping garments out of landfills and moving them
-            to communities across the globe.
+            We're a family-run exporter in Ontario. We sort, grade and ship quality
+            second-hand clothing and textiles — keeping wearable garments out of
+            landfills and moving them to the people who need them.
           </p>
           <div class="hero__actions">
             <a href="#contact" class="btn btn--primary">Start your order</a>
-            <a href="#services" class="btn btn--ghost">Explore services</a>
+            <a href="#services" class="btn btn--text">See how it works <span aria-hidden="true">→</span></a>
           </div>
 
-          <div class="hero__stats">
+          <dl class="hero__stats">
             <div class="stat">
-              <span class="stat__num" data-count="28" data-suffix="+">0</span>
-              <span class="stat__label">Countries served</span>
+              <dt class="stat__label">Countries served</dt>
+              <dd class="stat__num" data-count="28" data-suffix="+">0</dd>
             </div>
             <div class="stat">
-              <span class="stat__num" data-count="25" data-suffix="+">0</span>
-              <span class="stat__label">Years of experience</span>
+              <dt class="stat__label">Years in the trade</dt>
+              <dd class="stat__num" data-count="25" data-suffix="+">0</dd>
             </div>
             <div class="stat">
-              <span class="stat__num" data-count="35" data-prefix="$" data-suffix="K">0</span>
-              <span class="stat__label">Raised in relief aid</span>
+              <dt class="stat__label">Raised in relief aid</dt>
+              <dd class="stat__num" data-count="35" data-prefix="$" data-suffix="K">0</dd>
             </div>
-          </div>
+          </dl>
         </div>
 
-        <div class="hero__visual reveal" data-reveal="right" data-delay="150">
-          <div class="glass hero__card hero__card--main" data-parallax="-0.045">
-            <div class="hero__card-head">
-              <span class="dotrow"><i></i><i></i><i></i></span>
-              <span class="tag tag--live">Live shipments</span>
-            </div>
-            <div class="route">
-              <div class="route__node">
-                <strong>Ontario, CA</strong>
-                <small>Sorting &amp; grading</small>
-              </div>
-              <div class="route__line"><span></span></div>
-              <div class="route__node route__node--dest">
-                <strong>Worldwide</strong>
-                <small>Africa · Asia · Europe · Americas</small>
-              </div>
-            </div>
-            <div class="hero__bars">
-              <div class="bar"><span style="--h:64%"></span><small>Africa</small></div>
-              <div class="bar"><span style="--h:82%"></span><small>Asia</small></div>
-              <div class="bar"><span style="--h:48%"></span><small>Europe</small></div>
-              <div class="bar"><span style="--h:70%"></span><small>Americas</small></div>
-            </div>
-          </div>
-
-          <div class="glass hero__card hero__card--float">
-            <span class="leaf">♻</span>
-            <div>
-              <strong>Landfill diverted</strong>
-              <small>Tonnes of textiles reused every month</small>
-            </div>
-          </div>
+        <div class="hero__visual reveal" data-reveal="right">
+          <figure class="snap snap--a" data-parallax="-0.03">
+            <img src="assets/img/team.jpg" alt="Marc and Dushanthan Nanthakumar, the founders of DYN Exporters, in Ontario" loading="lazy" />
+            <figcaption>Marc &amp; Dushanthan — founders</figcaption>
+          </figure>
+          <figure class="snap snap--b" data-parallax="0.06">
+            <img src="assets/img/service-inquiry.jpg" alt="Bales of sorted used clothing ready for export" loading="lazy" />
+            <figcaption>Sorted &amp; graded, ready to ship</figcaption>
+          </figure>
+          <span class="stamp" aria-hidden="true">
+            <span class="stamp__ring">
+              <span class="stamp__top">est. 2019</span>
+              <span class="stamp__mid">DYN</span>
+              <span class="stamp__bot">Ontario · CA</span>
+            </span>
+          </span>
         </div>
       </div>
     </section>
@@ -130,77 +114,84 @@
     <!-- Marquee / trust -->
     <div class="marquee reveal" aria-hidden="true">
       <div class="marquee__track">
-        <span>Sorting</span><span>•</span><span>Grading</span><span>•</span><span>Wholesale Export</span><span>•</span><span>Textile Recycling</span><span>•</span><span>Ethical Reuse</span><span>•</span>
-        <span>Sorting</span><span>•</span><span>Grading</span><span>•</span><span>Wholesale Export</span><span>•</span><span>Textile Recycling</span><span>•</span><span>Ethical Reuse</span><span>•</span>
+        <span>Sorting</span><i>✳</i><span>Grading</span><i>✳</i><span>Wholesale export</span><i>✳</i><span>Textile recycling</span><i>✳</i><span>Ethical reuse</span><i>✳</i>
+        <span>Sorting</span><i>✳</i><span>Grading</span><i>✳</i><span>Wholesale export</span><i>✳</i><span>Textile recycling</span><i>✳</i><span>Ethical reuse</span><i>✳</i>
       </div>
     </div>
 
     <!-- Video showcase -->
     <section class="section video-section" id="story">
       <div class="container">
-        <div class="section__head section__head--center reveal">
-          <span class="eyebrow">Watch</span>
-          <h2 class="section__title">DYN in motion</h2>
-          <p class="section__sub">A closer look at how we sort, grade and give used clothing a second life around the world.</p>
+        <div class="section__head reveal">
+          <span class="eyebrow"><b>01</b> Watch</span>
+          <h2 class="section__title">See DYN in motion</h2>
+          <p class="section__sub">A short look at how a bag of clothes becomes someone's next favourite jacket, half a world away.</p>
         </div>
 
-        <button class="video-feature glass reveal" data-reveal="scale" data-yt="cw9XJvnpDO0" aria-label="Play the DYN Exporters feature video">
+        <button class="video-feature reveal" data-reveal="scale" data-yt="cw9XJvnpDO0" aria-label="Play the DYN Exporters feature video">
           <img class="video-feature__poster" src="https://i.ytimg.com/vi/cw9XJvnpDO0/maxresdefault.jpg" alt="DYN Exporters feature video" loading="lazy"
                onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/cw9XJvnpDO0/hqdefault.jpg';" />
           <span class="video-feature__shade"></span>
           <span class="video-play"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
           <span class="video-feature__label">
             <strong>Our story</strong>
-            <small>Play video</small>
+            <small>02:00 · play the film</small>
           </span>
         </button>
       </div>
     </section>
 
     <!-- About -->
-    <section class="section" id="about">
+    <section class="section section--about" id="about">
       <div class="container">
         <div class="section__head reveal">
-          <span class="eyebrow">About us</span>
-          <h2 class="section__title">A family business built on trust &amp; know-how</h2>
+          <span class="eyebrow"><b>02</b> Who we are</span>
+          <h2 class="section__title">A family business, built on know-how and a handshake.</h2>
         </div>
 
         <div class="about__grid">
           <div class="about__media reveal" data-reveal="left">
-            <div class="glass about__frame" data-parallax="0.05">
-              <img src="assets/img/team.jpg" alt="Marc Nanthakumar and Dushanthan Nanthakumar, founders of DYN Exporters Canada" loading="lazy" />
+            <div class="frame" data-parallax="0.04">
+              <img src="assets/img/service-local.jpg" alt="Racks of second-hand clothing sorted for local partners in Canada" loading="lazy" />
+              <span class="frame__tape frame__tape--tl"></span>
+              <span class="frame__tape frame__tape--br"></span>
             </div>
-            <div class="glass about__badge">
-              <strong>28+</strong>
-              <small>countries worldwide</small>
+            <div class="badge">
+              <span class="badge__num">28<sup>+</sup></span>
+              <span class="badge__txt">countries, and counting</span>
             </div>
           </div>
 
           <div class="about__body reveal" data-reveal="right" data-delay="120">
             <p class="lead">
-              DYN Exporters Canada Inc. is a family business run by
-              <strong>Marc Nanthakumar</strong> and <strong>Dushanthan Nanthakumar</strong>.
+              DYN Exporters Canada Inc. is run by two brothers —
+              <strong>Marc</strong> and <strong>Dushanthan Nanthakumar</strong>.
             </p>
             <p>
-              Marc has been in the industry for over <strong>25 years</strong>, bringing deep
-              experience in sourcing, sorting and grading used clothing. Today we do
-              business with over <strong>28 countries</strong> worldwide — always expanding
-              and welcoming new clients.
+              Marc has spent more than <strong>25 years</strong> learning this trade:
+              where to source, how to sort, and what actually gets worn in each market.
+              That eye is the whole business. Today we ship to over
+              <strong>28 countries</strong> — and we're always making room for one more.
             </p>
 
+            <blockquote class="pull">
+              “Nothing wearable should end up in a landfill. Someone, somewhere, still needs it.”
+              <cite>— the DYN way</cite>
+            </blockquote>
+
             <div class="team">
-              <div class="glass team__card">
-                <span class="team__avatar">MN</span>
+              <div class="person">
+                <span class="person__mark">MN</span>
                 <div>
                   <strong>Marc Nanthakumar</strong>
                   <small>Co-founder · 25+ years in the trade</small>
                 </div>
               </div>
-              <div class="glass team__card">
-                <span class="team__avatar">DN</span>
+              <div class="person">
+                <span class="person__mark">DN</span>
                 <div>
                   <strong>Dushanthan Nanthakumar</strong>
-                  <small>Co-founder · Operations &amp; partnerships</small>
+                  <small>Co-founder · operations &amp; partnerships</small>
                 </div>
               </div>
             </div>
@@ -213,119 +204,127 @@
     <section class="section" id="services">
       <div class="container">
         <div class="section__head reveal">
-          <span class="eyebrow">What we do</span>
-          <h2 class="section__title">Services tailored to your order</h2>
+          <span class="eyebrow"><b>03</b> What we do</span>
+          <h2 class="section__title">Two ways to work with us</h2>
           <p class="section__sub">
-            DYN exports used clothing worldwide. Whether it's Africa, Asia, Europe or the
-            Americas, our working knowledge of what garments are appropriate — both in
-            fashion and practicality — means you get exactly what you need.
+            We export used clothing worldwide — Africa, Asia, Europe, the Americas. Knowing
+            what suits each market, in fashion and in practicality, is exactly what you're
+            paying for.
           </p>
         </div>
 
-        <div class="cards cards--2">
-          <article class="glass service reveal" data-reveal="scale">
+        <div class="services">
+          <article class="service reveal" data-reveal="scale">
+            <span class="service__index">01</span>
             <div class="service__img">
               <img src="assets/img/service-inquiry.jpg" alt="Warehouse of sorted used clothing ready for export" loading="lazy" />
-              <span class="service__chip">Exporters</span>
             </div>
             <div class="service__body">
+              <span class="tag">For exporters</span>
               <h3>Inquiry for exports</h3>
-              <p>Come in, get a lay of the land, and get your order started. We'll tailor the perfect mix of graded garments for your market.</p>
-              <a href="#contact" class="link-arrow">Start an inquiry <span>→</span></a>
+              <p>Come in, get a lay of the land, and get your order started. We'll build the right mix of graded garments for your market.</p>
+              <a href="#contact" class="link-arrow">Start an inquiry <span aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <article class="glass service reveal" data-reveal="scale" data-delay="120">
+          <article class="service reveal" data-reveal="scale" data-delay="120">
+            <span class="service__index">02</span>
             <div class="service__img">
               <img src="assets/img/service-local.jpg" alt="Local thrift store shelves stocked with second-hand clothing" loading="lazy" />
-              <span class="service__chip">Local &amp; Canada</span>
             </div>
             <div class="service__body">
-              <h3>Local business / Thrift store</h3>
-              <p>Have a local store, or based within Canada? Book an appointment and we'll help you source the right stock for your customers.</p>
-              <a href="#contact" class="link-arrow">Book an appointment <span>→</span></a>
+              <span class="tag">Local &amp; Canada</span>
+              <h3>Local business / thrift store</h3>
+              <p>Run a shop, or based in Canada? Book an appointment and we'll help you source stock your customers will actually buy.</p>
+              <a href="#contact" class="link-arrow">Book an appointment <span aria-hidden="true">→</span></a>
             </div>
           </article>
         </div>
 
-        <div class="features reveal">
-          <div class="glass feature">
-            <span class="feature__ic">✓</span>
-            <h4>Expert sorting &amp; grading</h4>
-            <p>Consistent, market-appropriate quality across every bale.</p>
-          </div>
-          <div class="glass feature">
-            <span class="feature__ic">🌍</span>
-            <h4>Global reach</h4>
-            <p>Trusted logistics into four continents and growing.</p>
-          </div>
-          <div class="glass feature">
-            <span class="feature__ic">♻</span>
-            <h4>Sustainability first</h4>
-            <p>Every shipment keeps usable textiles out of landfill.</p>
-          </div>
-        </div>
+        <ul class="promise reveal">
+          <li>
+            <span class="promise__ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6"/></svg>
+            </span>
+            <h4>Sorted &amp; graded by hand</h4>
+            <p>Consistent, market-appropriate quality across every bale we pack.</p>
+          </li>
+          <li>
+            <span class="promise__ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>
+            </span>
+            <h4>Four continents, trusted routes</h4>
+            <p>Logistics we've refined over decades, into markets we know well.</p>
+          </li>
+          <li>
+            <span class="promise__ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l-3-5 3-2M17 7l3 5-3 2M9.5 20l2.5-16M14.5 20l-2-7"/></svg>
+            </span>
+            <h4>Landfill, last resort</h4>
+            <p>Every shipment keeps usable textiles in circulation and out of the ground.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- Impact / Projects -->
-    <section class="section" id="impact">
+    <section class="section section--impact" id="impact">
       <div class="container">
         <div class="section__head reveal">
-          <span class="eyebrow">Impact &amp; projects</span>
-          <h2 class="section__title">Reuse that gives back</h2>
-          <p class="section__sub">Beyond business, we partner with charities and communities to turn used clothing into real-world good.</p>
+          <span class="eyebrow"><b>04</b> Impact &amp; projects</span>
+          <h2 class="section__title">Reuse that gives something back</h2>
+          <p class="section__sub">Beyond the business, we partner with charities and communities to turn used clothing into real-world good.</p>
         </div>
 
         <div class="impact-grid">
-          <article class="glass impact impact--wide reveal" data-reveal="scale">
+          <article class="impact impact--wide reveal" data-reveal="scale">
             <div class="impact__img">
               <img src="assets/img/sickkids.jpg" alt="DYN Exporters SickKids hospital partnership" loading="lazy" />
             </div>
             <div class="impact__body">
               <span class="tag">Partnership</span>
               <h3>SickKids partnership</h3>
-              <p>We collect used clothing on behalf of SickKids Hospital — with over <strong>40% of the proceeds</strong> going directly toward the cause.</p>
+              <p>We collect used clothing on behalf of SickKids Hospital — with over <strong>40% of the proceeds</strong> going straight to the cause.</p>
             </div>
           </article>
 
-          <article class="glass impact reveal" data-delay="80">
+          <article class="impact reveal" data-delay="80">
             <div class="impact__img">
               <img src="assets/img/project-relief.jpg" alt="Clothing relief collected for Sri Lanka" loading="lazy" />
             </div>
             <div class="impact__body">
               <span class="tag">Relief</span>
               <h3>Sri Lanka relief drive</h3>
-              <p>Collected over <strong>$35,000</strong> worth of used clothing from the community as relief aid sent to Sri Lanka.</p>
+              <p>Gathered over <strong>$35,000</strong> worth of clothing from the community, sent as relief aid to Sri Lanka.</p>
             </div>
           </article>
 
-          <article class="glass impact reveal" data-delay="160">
+          <article class="impact reveal" data-delay="160">
             <div class="impact__img">
               <img src="assets/img/project-article.jpg" alt="2015 article tracing a garment from Canada to Sierra Leone" loading="lazy" />
             </div>
             <div class="impact__body">
-              <span class="tag">Featured 2015</span>
+              <span class="tag">Featured · 2015</span>
               <h3>Canada → Sierra Leone</h3>
-              <p>A 2015 article traced the journey of a single garment — from a spring clean in Canada to a household in Sierra Leone.</p>
+              <p>A 2015 article followed one garment's journey — from a spring clean in Canada to a household in Sierra Leone.</p>
             </div>
           </article>
 
-          <article class="glass impact impact--video reveal" data-delay="80" data-yt="5OgCxUQ8aoU" role="button" tabindex="0" aria-label="Play the OVERT partnership video">
+          <article class="impact impact--video reveal" data-delay="80" data-yt="5OgCxUQ8aoU" role="button" tabindex="0" aria-label="Play the OVERT partnership video">
             <div class="impact__img">
               <img src="https://i.ytimg.com/vi/5OgCxUQ8aoU/hqdefault.jpg" alt="Ontario Volunteer Emergency Response Team video" loading="lazy" />
               <span class="video-feature__shade"></span>
               <span class="video-play video-play--sm"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
             </div>
             <div class="impact__body">
-              <span class="tag">Community · Video</span>
+              <span class="tag">Community · watch</span>
               <h3>OVERT partnership</h3>
-              <p>Proud past partner of the Ontario Volunteer Emergency Response Team, supporting local readiness efforts.</p>
+              <p>A proud past partner of the Ontario Volunteer Emergency Response Team, backing local readiness.</p>
             </div>
           </article>
 
-          <article class="glass impact reveal" data-delay="160">
-            <div class="impact__icon">🕉</div>
+          <article class="impact impact--note reveal" data-delay="160">
+            <span class="impact__quote" aria-hidden="true">&ldquo;</span>
             <div class="impact__body">
               <span class="tag">Donation</span>
               <h3>Hindu Association donation</h3>
@@ -337,25 +336,31 @@
     </section>
 
     <!-- Contact -->
-    <section class="section" id="contact">
+    <section class="section section--contact" id="contact">
       <div class="container">
-        <div class="glass contact">
+        <div class="contact">
           <div class="contact__intro reveal">
-            <span class="eyebrow">Get in touch</span>
+            <span class="eyebrow"><b>05</b> Get in touch</span>
             <h2 class="section__title">Let's start your order</h2>
-            <p>We've worked with clients all over the world and we're always expanding. Reach out and we'll tailor the perfect order for you.</p>
+            <p>We've worked with clients all over the world, and we're always expanding. Tell us what you're after and we'll build the right order for you.</p>
 
             <ul class="contact__list">
               <li>
-                <span class="contact__ic">📞</span>
+                <span class="contact__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c0 8.3 6.7 15 15 15 .9 0 1.7-.7 1.7-1.6v-2.4c0-.8-.5-1.4-1.3-1.6l-2.6-.5c-.7-.1-1.4.1-1.8.7l-.7.9A11 11 0 0 1 8.6 9l.9-.7c.6-.4.8-1.1.7-1.8l-.5-2.6C9.5 3.2 8.9 2.7 8 2.7H5.6C4.7 2.7 4 3.5 4 4.4Z"/></svg>
+                </span>
                 <a href="tel:+16479621042">647-962-1042</a>
               </li>
               <li>
-                <span class="contact__ic">✉</span>
+                <span class="contact__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+                </span>
                 <a href="mailto:sales@dynexports.com">sales@dynexports.com</a>
               </li>
               <li>
-                <span class="contact__ic">📍</span>
+                <span class="contact__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.4 7-11a7 7 0 1 0-14 0c0 4.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                </span>
                 <span>Ontario, Canada</span>
               </li>
             </ul>
@@ -380,8 +385,8 @@
               <label for="type">I'm interested in</label>
               <select id="type" name="type">
                 <option>Inquiry for exports</option>
-                <option>Local business / Thrift store</option>
-                <option>Charity / Partnership</option>
+                <option>Local business / thrift store</option>
+                <option>Charity / partnership</option>
                 <option>Something else</option>
               </select>
             </div>
@@ -390,7 +395,7 @@
               <textarea id="message" name="message" rows="4" placeholder="Tell us about your order…" required></textarea>
             </div>
             <button type="submit" class="btn btn--primary btn--block">Send message</button>
-            <p class="form-note" id="formNote" hidden>Thanks for submitting! We'll be in touch shortly.</p>
+            <p class="form-note" id="formNote" hidden>Thanks — message on its way. We'll be in touch shortly.</p>
           </form>
         </div>
       </div>
@@ -401,22 +406,25 @@
     <div class="container footer__inner">
       <div class="footer__brand">
         <span class="brand__mark">DYN</span>
-        <p>Importing and exporting used clothing and textiles to reduce waste going to landfills.</p>
+        <p>A family-run Canadian exporter, keeping wearable clothing and textiles out of landfills — and moving them to the people who need them.</p>
       </div>
       <nav class="footer__links" aria-label="Footer">
+        <span class="footer__label">Explore</span>
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#impact">Impact</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="footer__contact">
+        <span class="footer__label">Say hello</span>
         <a href="tel:+16479621042">647-962-1042</a>
         <a href="mailto:sales@dynexports.com">sales@dynexports.com</a>
+        <span class="footer__place">Ontario, Canada</span>
       </div>
     </div>
     <div class="container footer__bottom">
-      <small>© <span id="year">2026</span> DYN Exporters Canada Inc. All rights reserved.</small>
-      <small>Ontario, Canada</small>
+      <small>© <span id="year">2026</span> DYN Exporters Canada Inc.</small>
+      <small>Made in Ontario · reused the world over</small>
     </div>
   </footer>
 
